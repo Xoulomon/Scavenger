@@ -1,0 +1,14 @@
+{
+    "_embedded": {
+        "records": [
+            {
+                "sequence": 7903091,
+                "closed_at": "2024-06-01T12:34:56Z",
+                "transaction_count": 12,
+                "operation_count": 25,
+                "successful_transaction_count": 11,
+                "failed_transaction_count": 1
+            }
+        ]
+    }
+}
