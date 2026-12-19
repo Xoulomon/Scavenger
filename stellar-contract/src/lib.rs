@@ -126,6 +126,9 @@ mod test_reward_fuzz_coverage;
 
 #[cfg(test)]
 mod validation_properties;
+#[cfg(test)]
+#[path = "../../contracts/scavenger/src/test_coverage_gaps.rs"]
+mod test_coverage_gaps;
 
 pub use errors::Error;
 // Consolidated, deduplicated pub use block (fixes duplicate symbol exports)
