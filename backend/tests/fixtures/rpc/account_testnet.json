@@ -1,0 +1,21 @@
+{
+    "id": "GDQOE23CFSUMSVQK4Y5JHPPYK73VYCNHZHA7ENKCV37P6SUEO6XQBKPP",
+    "sequence": "7903087927762945",
+    "balances": [
+        {
+            "balance": "9999.9999900",
+            "asset_type": "native"
+        }
+    ],
+    "thresholds": {
+        "low_threshold": 0,
+        "med_threshold": 0,
+        "high_threshold": 0
+    },
+    "flags": {
+        "auth_required": false,
+        "auth_revocable": false,
+        "auth_immutable": false
+    },
+    "last_modified_ledger": 1234567
+}
